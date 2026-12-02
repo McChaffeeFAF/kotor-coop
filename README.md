@@ -7,9 +7,8 @@
 > [co-op guide](https://github.com/McChaffeeFAF/reone/blob/coop/next/doc/coop.md).
 >
 > This repository and its v0.5.2 release are no longer updated. The new build uses a newer network
-> protocol, so it cannot play with v0.5.x: everyone in a game needs the same version. There is
-> no prebuilt download for the new build yet; build it from source, or watch the new repository
-> for a release.
+> protocol, so it cannot play with v0.5.x: everyone in a game needs the same version. Download the new build from its
+> [releases page](https://github.com/McChaffeeFAF/reone/releases).
 
 Play Star Wars: Knights of the Old Republic's campaign online with friends. KotOR Co-op
 is a fan-made, open-source engine based on [reone](https://github.com/seedhartha/reone)
