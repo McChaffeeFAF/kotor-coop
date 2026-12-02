@@ -1,5 +1,16 @@
 # KotOR Co-op
 
+> **This repository has moved.** Co-op development now continues at
+> **[McChaffeeFAF/reone](https://github.com/McChaffeeFAF/reone)** (branch `coop/next`), a fork that
+> tracks the current upstream [modawan/reone](https://github.com/modawan/reone). It adds joining
+> by join code instead of IP address, plus many story and side-quest fixes. See its
+> [co-op guide](https://github.com/McChaffeeFAF/reone/blob/coop/next/doc/coop.md).
+>
+> This repository and its v0.5.2 release are no longer updated. The new build uses a newer network
+> protocol, so it cannot play with v0.5.x: everyone in a game needs the same version. There is
+> no prebuilt download for the new build yet; build it from source, or watch the new repository
+> for a release.
+
 Play Star Wars: Knights of the Old Republic's campaign online with friends. KotOR Co-op
 is a fan-made, open-source engine based on [reone](https://github.com/seedhartha/reone)
 (GPL-3.0). It plays the game from your own installed copy and adds host-authoritative
